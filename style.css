@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #222;
+}
+
+header {
+    background: #111;
+    padding: 15px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(to right, #111, #444);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 span {
+    color: #ffdd57;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ffdd57;
+    color: #111;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 40px 80px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.card {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 4px solid #111;
+}
+
+.small {
+    font-size: 14px;
+    color: #666;
+}
+
+.contact-info p {
+    margin: 8px 0;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
